@@ -1,0 +1,555 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="container-fluid">
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>School Hero</title>
+
+<link rel="stylesheet" href="schoooool.css">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* HERO */
+
+.hero{
+
+    background:url("school33.jpg") center center/cover no-repeat;
+    height:100vh;
+    position:relative;
+
+}
+
+/* Dark Overlay */
+
+.hero::before{
+
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.35);
+
+}
+
+.navbar{
+
+    position:absolute;
+    width:100%;
+    z-index:99;
+    padding-top:20px;
+
+}
+
+/* Logo */
+
+.logo img{
+
+    width:70px;
+
+}
+
+.logo-text h2{
+
+    color:#d5a321;
+    font-weight:700;
+    margin-bottom:0;
+
+}
+
+.logo-text h3{
+
+    color:#fff;
+    font-size:36px;
+    margin-bottom:0;
+
+}
+
+.logo-text p{
+
+    color:#fff;
+    font-style:italic;
+
+}
+
+/* Navbar */
+
+.navbar-nav .nav-link{
+
+    color:#fff !important;
+    font-weight:700;
+    margin-left:20px;
+    transition:.3s;
+
+}
+
+.navbar-nav .nav-link:hover{
+
+    color:#d5a321 !important;
+
+}
+
+/* Side Menu */
+
+.side-menu{
+
+    position:absolute;
+    top:50%;
+    left:0;
+    transform:translateY(-50%);
+    z-index:100;
+
+}
+
+.side-menu a{
+
+    display:block;
+    writing-mode:vertical-rl;
+    transform:rotate(180deg);
+
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+    letter-spacing:1px;
+
+    padding:20px 8px;
+
+    border-left:3px solid rgba(255,255,255,.4);
+
+    transition:.3s;
+
+}
+
+.side-menu a:hover{
+
+    color:#ffc107;
+
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.logo-text h3{
+
+    font-size:24px;
+
+}
+
+.navbar-collapse{
+
+    background:#111;
+    padding:20px;
+
+}
+
+.side-menu{
+
+    display:none;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container-fluid">
+
+<a class="navbar-brand d-flex align-items-center logo" href="#">
+
+<img src="logo.svg" alt="">
+
+<div class="ms-3 logo-text">
+
+<h2>GEMS</h2>
+
+<h3>Modern Academy</h3>
+
+<p>SMART CITY - KOCHI</p>
+
+</div>
+
+</a>
+
+<button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse justify-content-end" id="menu">
+
+<ul class="navbar-nav">
+
+<li class="nav-item">
+<a class="nav-link active text-warning" href="school.html">HOME</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="our school.html">OUR SCHOOL</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="curriculum.html">CURRICULUM</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="life.html">STUDENT LIFE</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="parent.html">PARENTS</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="careers.html">CAREERS</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.htm">CONTACT US</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Side Menu -->
+
+<div class="side-menu">
+
+<a href="#">ENROL FROM HOME</a>
+
+<a href="#">PARENT PORTAL</a>
+
+<a href="#">VIRTUAL TOUR</a>
+
+</div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+<section class="vision-section">
+
+    <!-- Decorative Shapes -->
+    <span class="plus plus1">+</span>
+    <span class="plus plus2">+</span>
+    <span class="circle circle1"></span>
+    <span class="circle circle2"></span>
+
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="top-content">
+
+            <div class="icon-box">
+                <img src="logo.svg" alt="Vision Icon">
+            </div>
+
+            <div class="heading">
+
+                <h1>
+                    <span class="gray">Vision</span>
+                    <span class="blue">and Mission</span>
+                </h1>
+
+                <div class="heading-line">
+
+                    <div class="line"></div>
+
+                    <p>
+                        Focusing on the bigger picture - helping our
+                        students become great human beings first.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Content -->
+
+        <div class="content">
+
+            <div class="text-area">
+
+                <div class="box">
+
+                    <h2>Vision</h2>
+
+                    <p>
+                        Inspire lifelong learners who lead with wisdom,
+                        proficiency and values, contributing towards a
+                        sustainable global community.
+                    </p>
+
+                </div>
+
+                <div class="box">
+
+                    <h2>Mission</h2>
+
+                    <p>
+                        At GEMS Modern Academy Kochi, we nurture leaders
+                        through quality education in a safe and supportive
+                        environment, with a focus on empathy and global
+                        competencies for lifelong success.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="image-box">
+
+                <img src="student.jpg" alt="Mission Image">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<footer class="footer">
+
+<div class="container">
+
+<div class="row gy-5">
+
+<!-- Quick Links -->
+
+<div class="col-lg-4">
+
+<h4>Quick Links</h4>
+
+<div class="row">
+
+<div class="col-6">
+
+<ul>
+
+<li><a href="#">Home</a></li>
+<li><a href="#">Our School</a></li>
+<li><a href="#">Parents</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Privacy Policy</a></li>
+<li><a href="#">Contact Us</a></li>
+
+</ul>
+
+</div>
+
+<div class="col-6">
+
+<ul>
+
+<li><a href="#">Curriculum</a></li>
+<li><a href="#">Student Life</a></li>
+<li><a href="#">Careers</a></li>
+<li><a href="#">Terms & Conditions</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Address -->
+
+<div class="col-lg-3">
+
+<h4>Address</h4>
+
+<p>
+Plot B1-4, Smart City Kochi,<br>
+Opp. Infopark Phase II,<br>
+Kakkanad, Kerala 682303, India
+</p>
+
+<h5 class="green">General Enquiry</h5>
+
+<p>
+Email: enquiry@example.com<br>
+Phone: 0484-2587800
+</p>
+
+<h5 class="green">Admissions Enquiry</h5>
+
+<p>
+Email: admissions@example.com<br>
+Phone: 7994205050, 0484-2587800<br>
+7994102020
+</p>
+
+</div>
+
+<!-- Newsletter -->
+
+<div class="col-lg-5">
+
+<h4 class="newsletter-title">Subscribe Newsletter</h4>
+
+<div class="newsletter mb-4">
+
+<input type="email" class="form-control" placeholder="Your Email Address">
+
+<button>
+<i class="bi bi-arrow-right"></i>
+</button>
+
+</div>
+
+<div class="d-flex flex-wrap gap-3 mb-5">
+
+<a href="#" class="btn-admission">
+2025-2026 ADMISSIONS
+</a>
+
+<a href="#" class="btn-download">
+DOWNLOADS
+</a>
+
+</div>
+
+<div class="d-flex align-items-center">
+
+<h5 class="me-4 mb-0">Follow us</h5>
+
+<div class="social">
+
+<a href="#"><i class="bi bi-facebook"></i></a>
+
+<a href="#"><i class="bi bi-instagram"></i></a>
+
+<a href="#"><i class="bi bi-youtube"></i></a>
+
+<a href="#"><i class="bi bi-linkedin"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Bottom -->
+
+<div class="footer-bottom">
+
+<div class="row align-items-center">
+
+<div class="col-lg-4">
+
+<div class="d-flex align-items-center">
+
+<div class="logo me-3">
+GEMS
+</div>
+
+<div>
+
+<div class="company">
+Modern Academy
+</div>
+
+<div class="small-text">
+SMART CITY - KOCHI
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-4 text-center">
+
+<p class="mb-1">
+Copyright © 2026
+</p>
+
+<p class="mb-0">
+Gems Modern Academy All Rights Reserved.
+</p>
+
+</div>
+
+<div class="col-lg-4 text-lg-end text-center mt-4 mt-lg-0">
+
+<div class="designed">
+Designed By: MUHAMMAD YASIN 
+</div>
+
+<div class="small-text">
+Web Designing Company In Kochi
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</footer>
+
+
+
+
+
+
+</body>
+</html>
+
+
+
+
